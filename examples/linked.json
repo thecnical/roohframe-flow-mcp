@@ -1,0 +1,8 @@
+{
+  "key":"river-01","account":"pro1","maxCredits":0,"aspect":"16:9",
+  "continuity":"An ivory paper boat with a gold stripe drifts right in pale blue water. Overcast daylight. No text.",
+  "beats":[
+    {"seconds":4,"action":"A single raindrop hits beside the boat.","endPose":"The bow points right."},
+    {"seconds":6,"action":"Continue drifting past a red leaf.","camera":"Follow from the waterline.","continuePrevious":true}
+  ]
+}

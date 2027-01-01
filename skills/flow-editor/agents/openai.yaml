@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Editor"
+  short_description: "Fit verified clips, narration and timed captions into an edit"
+  default_prompt: "Use $flow-editor to prepare a local preview using my audio, with no new generation."

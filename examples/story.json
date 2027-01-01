@@ -1,0 +1,4 @@
+{
+ "key":"crane-test-01","account":"pro1","maxCredits":0,"maxPerShot":0,
+ "shots":[{"prompt":"A folded paper crane opens its wings at sunrise. Locked camera, no music.","seconds":8,"aspect":"16:9"}]
+}

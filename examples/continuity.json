@@ -1,0 +1,8 @@
+{
+ "key":"two-shots-01","account":"pro1","maxCredits":0,"aspect":"9:16",
+ "continuity":"An ivory origami crane with a single gold wingtip beside an indigo lake, sunrise on the left. No lettering or music.",
+ "beats":[
+  {"action":"The wingtip trembles and the bird lifts off.","camera":"Low close-up.","endPose":"Wings high, facing right.","seconds":4},
+  {"action":"Wings high, the bird glides right along the water.","camera":"Track right.","endPose":"The bird lands on a rock.","seconds":6}
+ ]
+}

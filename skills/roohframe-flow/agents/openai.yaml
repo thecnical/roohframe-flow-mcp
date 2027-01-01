@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roohframe Flow"
+  short_description: "Plan Flow shots, review clips and edit captions and sound"
+  default_prompt: "Use $roohframe-flow to prepare a local preview plan and check my files before generation."

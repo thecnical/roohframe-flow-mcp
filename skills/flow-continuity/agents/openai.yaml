@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Continuity"
+  short_description: "Keep the same design, framing and movement across shots"
+  default_prompt: "Use $flow-continuity to check my reference images and build a continuity plan without uploading."

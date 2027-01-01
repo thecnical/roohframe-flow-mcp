@@ -1,0 +1,28 @@
+{
+  "name": "roohframe-flow",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dashboard": "node src/dashboard.js",
+    "test:v4": "node --test test/v4.test.js",
+    "setup": "node src/setup.js",
+    "offline": "node src/setup.js --offline",
+    "doctor": "node src/doctor.js",
+    "test": "node --test test/*.test.js",
+    "demo": "node src/cli.js flow_plan @examples/story.json",
+    "demo:linked": "node src/cli.js flow_storyboard @examples/linked.json",
+    "test:studio": "node --test test/studio.test.js",
+    "disconnect": "node src/setup.js --disconnect",
+    "bundle": "python bundle.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "^4.1.12"
+  },
+  "description": "Local Google Flow production tools for Claude Code and Codex"
+}

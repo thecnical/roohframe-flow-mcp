@@ -1,0 +1,111 @@
+1
+00:00:00,417 --> 00:00:04,000
+One eight-second Flow shot.
+
+2
+00:00:04,208 --> 00:00:06,500
+Set up Roohframe on Windows.
+
+3
+00:00:07,333 --> 00:00:10,583
+Install Node.js 24 and FFmpeg.
+
+4
+00:00:10,792 --> 00:00:14,750
+Check all three commands in a new terminal.
+
+5
+00:00:15,583 --> 00:00:18,333
+Extract the whole ZIP to a permanent folder.
+
+6
+00:00:18,542 --> 00:00:22,208
+Review the files, then run Setup.cmd.
+
+7
+00:00:23,042 --> 00:00:26,458
+The installer downloads dependencies and checks the server.
+
+8
+00:00:26,667 --> 00:00:28,875
+Look for the successful dry run.
+
+9
+00:00:29,708 --> 00:00:33,750
+Leave the first display name blank and press Enter.
+
+10
+00:00:33,958 --> 00:00:35,667
+This skips Chrome pairing.
+
+11
+00:00:36,500 --> 00:00:39,958
+Open this folder in Codex or Claude Code.
+
+12
+00:00:40,167 --> 00:00:44,292
+Review the project settings before trusting the server.
+
+13
+00:00:45,125 --> 00:00:49,958
+Run npm run demo in the project folder.
+
+14
+00:00:50,167 --> 00:00:53,458
+It only plans a shot and spends no credits.
+
+15
+00:00:54,292 --> 00:00:58,042
+Put your video in Input.
+
+16
+00:00:58,250 --> 00:01:01,458
+Ask the client to import it and open the dashboard.
+
+17
+00:01:02,292 --> 00:01:04,500
+Select Shot 1 to play the clip.
+
+18
+00:01:04,708 --> 00:01:08,208
+Dashboard.cmd also opens the viewer.
+
+19
+00:01:09,042 --> 00:01:15,250
+Optional Flow Pro setup • Run npm run setup.
+
+20
+00:01:15,458 --> 00:01:19,708
+Enter the exact display name. Never enter a password.
+
+21
+00:01:20,542 --> 00:01:23,875
+In Chrome Extensions, enable Developer mode.
+
+22
+00:01:24,083 --> 00:01:29,375
+Choose Load unpacked and select the printed pro1 folder.
+
+23
+00:01:30,208 --> 00:01:34,083
+Keep Chrome open and verify the account with flow_check.
+
+24
+00:01:34,292 --> 00:01:38,625
+Review the prompt, uploads and credit cap before approval.
+
+25
+00:01:39,458 --> 00:01:43,667
+If a submitted shot stalls, collect it using the same job ID.
+
+26
+00:01:43,875 --> 00:01:46,500
+Sending it again could spend more credits.
+
+27
+00:01:47,333 --> 00:01:49,292
+Start with a local shot plan.
+
+28
+00:01:49,500 --> 00:01:52,167
+Run npm run demo.

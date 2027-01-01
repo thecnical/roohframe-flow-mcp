@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roohframe • Studio</title><link rel="stylesheet" href="app.css"></head>
+<body><header><div class="bar"><div class="brand"><svg viewBox="0 0 52 40" aria-hidden="true"><path fill="#efd4a2" d="M2 4l28 10 17-9-12 23-12 9z"/><path fill="#ae7241" d="M2 4l33 24-12 9 3-13z"/><path fill="#fff4db" d="M23 37l12-22L51 8 35 28z"/><path fill="#d89e65" d="M35 15l13-13 3 6z"/></svg>Roohframe <em>Studio</em></div><span id="network">Connecting</span></div></header>
+<main>
+<div class="top"><div><small>PRODUCTION MONITOR　 /　 04</small><h1>Studio overview</h1></div><button id="refresh">↻　Refresh</button></div>
+<div id="error" hidden>Unable to refresh. Check that your local dashboard is still running.</div>
+<div class="summary" id="stats"></div>
+<div class="columns"><section><div class="panel"><div class="toolbar"><h2>Production queue</h2><label>Show <select id="filter"><option value="all">All jobs</option><option value="active">In progress</option><option value="paused">Paused</option><option value="done">Completed</option></select></label></div>
+<input type="search" id="search" placeholder="Search by batch key or ID" aria-label="Search jobs"><div id="jobs"></div></div>
+<div class="panel" id="watch" hidden><div class="toolbar"><h2 id="watchName">Screening room</h2><button id="close">Close</button></div><video id="player" controls playsinline preload="metadata"></video><div class="row"><p id="cliptitle"></p><a id="saveclip" download>Save MP4</a></div></div>
+<div class="panel"><h2>Caption tracks</h2><div id="tracks"></div></div></section>
+<aside><div class="panel"><h2>Chrome profiles</h2><div id="profiles"></div><p class="hint">Balances reflect the last Flow check. Daily caps reset at 00:00 UTC.</p></div>
+<div class="panel"><h2>Character library</h2><div id="cast"></div></div>
+<div class="guide"><small>QUICK START</small><h2>From voice to cut</h2><ol><li>Place a recording in Input.</li><li>Ask your client for an audio plan.</li><li>Review shot lengths and upload scope.</li></ol><button id="copy">Copy offline prompt</button></div></aside></div>
+<footer><span>ROOHFRAME　/　4.1</span><span id="time"></span></footer></main><script src="app.js"></script></body></html>

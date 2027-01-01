@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Reviewer"
+  short_description: "Check shot integrity, continuity, playback and delivery"
+  default_prompt: "Use $flow-reviewer to verify my latest completed clip and show it in the local dashboard."

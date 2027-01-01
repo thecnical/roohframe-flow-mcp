@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Producer"
+  short_description: "Run authorized batches with live checks and credit caps"
+  default_prompt: "Use $flow-producer to check my selected profile and budget before starting any authorized work."

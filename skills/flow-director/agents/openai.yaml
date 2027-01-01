@@ -1,0 +1,4 @@
+interface:
+  display_name: "Flow Director"
+  short_description: "Plan timed camera beats and sound cues without spending"
+  default_prompt: "Use $flow-director to turn my idea into a timed shot plan and list proposed uploads without generating."

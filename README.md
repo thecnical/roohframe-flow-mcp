@@ -182,7 +182,20 @@ To disconnect, remove the extension from the relevant Chrome profiles, quit Chro
 
 ## Development
 
-Run `npm test` and `npm run doctor` for local checks. With Python 3.10+ use `npm run bundle` to build an allowlisted source ZIP and SHA-256 checksum. Never publish a working directory. This preview has no project distribution licence selected. Keep project code and example media rights separate. The bundled Kalam font has its [own licence](fonts/OFL.txt).
+Run `npm test` and `npm run doctor` for local checks. With Python 3.10+ use `npm run bundle` to build an allowlisted source ZIP and SHA-256 checksum. Never publish a working directory. Keep project code and example media rights separate. The bundled Kalam font has its [own licence](fonts/OFL.txt).
 
 [Codex MCP](https://developers.openai.com/codex/mcp/) · [Claude Code MCP](https://code.claude.com/docs/en/mcp) · [Chrome native messaging](https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging)
 
+
+
+## Support
+
+[Buy Me a Coffee](https://buymeacoffee.com/chandanpandit)
+
+## License
+
+Proprietary — All rights reserved.
+
+Use Roohframe Flow MCP only with accounts and material you have permission to use. You are responsible for complying with applicable laws and Google Flow's terms.
+
+© 2026 Chandan Pandey ([github.com/thecnical](https://github.com/thecnical))

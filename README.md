@@ -17,6 +17,48 @@
 
 > **Independent preview.** The live connector uses the English Google Flow interface in an existing Chrome profile. A layout, model or pricing change can interrupt a job. Use only accounts and material you have permission to use. See [privacy and operating limits](PRIVACY.md).
 
+## Set up with an AI assistant
+
+Open Codex or Claude Code on your computer, then copy and paste this prompt. If your assistant cannot run commands, ask it to guide you through them instead.
+
+```text
+Help me set up Roohframe Flow MCP for my AI client:
+https://github.com/thecnical/roohframe-flow-mcp
+
+First ask which client I use (Codex or Claude Code), whether I want offline
+planning/editing or optional live Flow, and where to keep the project.
+Check my OS and dependencies. This is a Windows beta; do not assume support
+on other platforms.
+
+Read README.md, START-HERE.md and the relevant setup and privacy docs.
+Inspect the setup scripts before running them. Follow the current instructions
+instead of guessing. If needed, get the complete repository into a permanent,
+private, writable folder. Explain downloads and ask before installing software.
+
+Check Node.js 24, npm, FFmpeg and ffprobe as documented. Set up dependencies
+and my client's MCP settings and skills without overwriting unrelated settings.
+Show me what changes. Help me open the folder in my client, review and approve
+the MCP server if I trust it, and restart the session if needed. Guide me
+through manual steps you cannot perform.
+
+Run the documented offline, doctor and demo checks. Report actual results and
+troubleshoot failures. A successful demo is a plan, not a generated video.
+Do not claim a check passed if it did not.
+
+If I choose live Flow, explain the requirements: my own eligible signed-in
+Flow Pro account, Chrome profile and available credits. Guide me through the
+documented profile-specific extension pairing. Run flow_health and then
+flow_check; a local health check alone does not verify the signed-in account.
+Let me handle login and permissions. Never request or store my email, password,
+OTP, recovery codes or API key.
+
+Do not upload references, submit live generation or spend credits without my
+separate approval after reviewing account, prompt, model, aspect, duration,
+uploads, linked frames and credit caps. A zero cap is not permission to run
+a live job. Finish with what was configured, checks passed or failed, remaining
+manual steps and how to start using the MCP.
+```
+
 ## Your first shot plan
 
 Install **Node.js 24 with npm** and **FFmpeg with ffprobe**. Extract the entire project to a permanent, private folder. Review the code before running it.
